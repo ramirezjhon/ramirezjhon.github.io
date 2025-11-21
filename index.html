@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio – Jhon Ramírez Salgado</title>
+
+   
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+   
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-black fixed-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">Jhon Ramírez</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                <li class="nav-item"><a class="nav-link" href="#sobre">Sobre mí</a></li>
+                <li class="nav-item"><a class="nav-link" href="#habilidades">Habilidades</a></li>
+                <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+<header id="inicio" class="hero d-flex align-items-center text-white">
+    <div class="container text-center">
+
+     
+        <img src="Jhon.jpeg" class="perfil-img mb-4" alt="Foto de Jhon Ramírez Salgado">
+
+        <h1 class="fw-bold">Hola, soy <span class="text-primary">Jhon Ramírez</span></h1>
+        <p class="lead">Estudiante de programación – Desarrollo Web Front-End</p>
+        <a href="#proyectos" class="btn btn-primary btn-lg mt-3">Ver proyectos</a>
+    </div>
+</header>
+
+
+<section id="sobre" class="py-5 text-white bg-dark">
+    <div class="container">
+        <h2 class="text-center mb-4">Sobre mí</h2>
+        <p class="text-center w-75 mx-auto">
+            Soy un estudiante de programacion apasionado por el desarrollo web. Me encanta crear interfaces modernas,
+            funcionales y con buen diseño. Este portafolio es una demostración de mis habilidades aplicando HTML,
+            CSS, JavaScript y Bootstrap.
+        </p>
+    </div>
+</section>
+
+
+<section id="habilidades" class="py-5 text-white">
+    <div class="container">
+        <h2 class="text-center mb-4">Habilidades</h2>
+
+        <div class="row text-center">
+            <div class="col-md-3">
+                <i class="fa-brands fa-html5 icon"></i>
+                <h5>HTML5</h5>
+            </div>
+            <div class="col-md-3">
+                <i class="fa-brands fa-css3-alt icon"></i>
+                <h5>CSS3</h5>
+            </div>
+            <div class="col-md-3">
+                <i class="fa-brands fa-square-js icon"></i>
+                <h5>JavaScript</h5>
+            </div>
+            <div class="col-md-3">
+                <i class="fa-brands fa-bootstrap icon"></i>
+                <h5>Bootstrap</h5>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section id="proyectos" class="py-5 bg-dark text-white">
+    <div class="container">
+        <h2 class="text-center mb-4">Proyectos</h2>
+
+        <div class="row">
+
+            <div class="col-md-4 mb-4">
+                <div class="card bg-black text-white border-light">
+                    <img src="https://clockify.me/assets/images/es/time-tracker-screenshot-es.png" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Controlador de Tareas</h5>
+                        <p>Sistema web básico hecho con JavaScript para gestionar tareas y pendientes.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="card bg-black text-white border-light">
+                    <img src="https://mir-s3-cdn-cf.behance.net/project_modules/1400/38b77d173223687.648d647347876.png" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Landing Page Gamer</h5>
+                        <p>Diseño moderno creado con HTML, CSS y Bootstrap para una marca gaming.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="card bg-black text-white border-light">
+                    <img src="https://res.cloudinary.com/dz209s6jk/image/upload/v1669934210/Screenshots/qxrlrqlwptcnn5z8ajt5.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Calculadora Web</h5>
+                        <p>Calculadora interactiva programada con JavaScript puro y estilo personalizado.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<section id="contacto" class="py-5 text-white">
+    <div class="container">
+        <h2 class="text-center mb-4">Contacto</h2>
+
+        <form class="w-75 mx-auto">
+            <input type="text" class="form-control mb-3" placeholder="Nombre">
+            <input type="email" class="form-control mb-3" placeholder="Correo">
+            <textarea class="form-control mb-3" rows="4" placeholder="Mensaje"></textarea>
+            <button class="btn btn-primary w-100">Enviar mensaje</button>
+        </form>
+    </div>
+</section>
+
+
+<footer class="text-center py-3 bg-black text-light">
+    © 2025 | Portafolio de Jhon Ramírez Salgado
+</footer>
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
